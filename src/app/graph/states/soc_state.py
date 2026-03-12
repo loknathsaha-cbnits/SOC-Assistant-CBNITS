@@ -1,0 +1,1 @@
+# Shared SOC state
